@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 364,
-  "updatedAt": "2026-11-28T13:53:57.700Z",
+  "totalPulls": 365,
+  "updatedAt": "2026-11-28T21:27:32.000Z",
   "lastPull": {
-    "id": 467,
-    "name": "magmortar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/467.png",
+    "id": 112,
+    "name": "rhydon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
     "types": [
-      "fire"
+      "ground",
+      "rock"
     ],
-    "totalStats": 540,
-    "grade": "SR",
-    "pulledAt": "2026-11-28T13:53:57.700Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-11-28T21:27:32.000Z"
   },
   "pulls": [
+    {
+      "id": 112,
+      "name": "rhydon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-11-28T21:27:32.000Z"
+    },
     {
       "id": 467,
       "name": "magmortar",
@@ -116,18 +129,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-11-25T23:22:14.453Z"
-    },
-    {
-      "id": 798,
-      "name": "kartana",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/798.png",
-      "types": [
-        "grass",
-        "steel"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-11-25T14:47:35.064Z"
     }
   ],
   "pokemon": {
@@ -577,6 +578,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T11:36:28.410Z",
       "lastPulledAt": "2026-11-21T11:36:28.410Z"
+    },
+    "112": {
+      "id": 112,
+      "name": "rhydon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-11-28T21:27:32.000Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-28T21:27:32.000Z",
+      "lastPulledAt": "2026-11-28T21:27:32.000Z"
     },
     "113": {
       "id": 113,
