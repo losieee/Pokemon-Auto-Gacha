@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 366,
-  "updatedAt": "2026-11-29T02:24:51.271Z",
+  "totalPulls": 367,
+  "updatedAt": "2026-11-29T10:43:54.836Z",
   "lastPull": {
-    "id": 342,
-    "name": "crawdaunt",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png",
+    "id": 407,
+    "name": "roserade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png",
     "types": [
-      "water",
-      "dark"
+      "grass",
+      "poison"
     ],
-    "totalStats": 468,
-    "grade": "R",
-    "pulledAt": "2026-11-29T02:24:51.271Z"
+    "totalStats": 515,
+    "grade": "SR",
+    "pulledAt": "2026-11-29T10:43:54.836Z"
   },
   "pulls": [
+    {
+      "id": 407,
+      "name": "roserade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T10:43:54.836Z"
+    },
     {
       "id": 342,
       "name": "crawdaunt",
@@ -118,18 +130,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-11-26T15:19:02.052Z"
-    },
-    {
-      "id": 1020,
-      "name": "gouging-fire",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1020.png",
-      "types": [
-        "fire",
-        "dragon"
-      ],
-      "totalStats": 590,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T05:13:47.034Z"
     }
   ],
   "pokemon": {
@@ -2076,6 +2076,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T18:30:10.994Z",
       "lastPulledAt": "2026-09-18T18:30:10.994Z"
+    },
+    "407": {
+      "id": 407,
+      "name": "roserade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T10:43:54.836Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T10:43:54.836Z",
+      "lastPulledAt": "2026-11-29T10:43:54.836Z"
     },
     "409": {
       "id": 409,
