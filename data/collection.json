@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 365,
-  "updatedAt": "2026-11-28T21:27:32.000Z",
+  "totalPulls": 366,
+  "updatedAt": "2026-11-29T02:24:51.271Z",
   "lastPull": {
-    "id": 112,
-    "name": "rhydon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
+    "id": 342,
+    "name": "crawdaunt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png",
     "types": [
-      "ground",
-      "rock"
+      "water",
+      "dark"
     ],
-    "totalStats": 485,
+    "totalStats": 468,
     "grade": "R",
-    "pulledAt": "2026-11-28T21:27:32.000Z"
+    "pulledAt": "2026-11-29T02:24:51.271Z"
   },
   "pulls": [
+    {
+      "id": 342,
+      "name": "crawdaunt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 468,
+      "grade": "R",
+      "pulledAt": "2026-11-29T02:24:51.271Z"
+    },
     {
       "id": 112,
       "name": "rhydon",
@@ -118,17 +130,6 @@
       "totalStats": 590,
       "grade": "SR",
       "pulledAt": "2026-11-26T05:13:47.034Z"
-    },
-    {
-      "id": 182,
-      "name": "bellossom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/182.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-11-25T23:22:14.453Z"
     }
   ],
   "pokemon": {
@@ -1746,10 +1747,10 @@
       "totalStats": 468,
       "grade": "R",
       "pulledAt": "2026-10-10T09:03:27.191Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T09:03:27.191Z",
-      "lastPulledAt": "2026-11-11T00:24:07.411Z"
+      "lastPulledAt": "2026-11-29T02:24:51.271Z"
     },
     "344": {
       "id": 344,
