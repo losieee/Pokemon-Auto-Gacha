@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 370,
-  "updatedAt": "2026-11-30T09:19:34.574Z",
+  "totalPulls": 371,
+  "updatedAt": "2026-11-30T22:42:36.092Z",
   "lastPull": {
-    "id": 81,
-    "name": "magnemite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+    "id": 581,
+    "name": "swanna",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png",
     "types": [
-      "electric",
-      "steel"
+      "water",
+      "flying"
     ],
-    "totalStats": 325,
-    "grade": "N",
-    "pulledAt": "2026-11-30T09:19:34.574Z"
+    "totalStats": 473,
+    "grade": "R",
+    "pulledAt": "2026-11-30T22:42:36.092Z"
   },
   "pulls": [
+    {
+      "id": 581,
+      "name": "swanna",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 473,
+      "grade": "R",
+      "pulledAt": "2026-11-30T22:42:36.092Z"
+    },
     {
       "id": 81,
       "name": "magnemite",
@@ -119,17 +131,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-11-27T23:42:23.739Z"
-    },
-    {
-      "id": 704,
-      "name": "goomy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-11-27T15:37:20.438Z"
     }
   ],
   "pokemon": {
@@ -2987,10 +2988,10 @@
       "totalStats": 473,
       "grade": "R",
       "pulledAt": "2026-10-16T20:59:42.840Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T20:59:42.840Z",
-      "lastPulledAt": "2026-10-16T20:59:42.840Z"
+      "lastPulledAt": "2026-11-30T22:42:36.092Z"
     },
     "587": {
       "id": 587,
