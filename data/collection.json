@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-11-30T00:56:41.304Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-11-30T09:19:34.574Z",
   "lastPull": {
-    "id": 658,
-    "name": "greninja",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+    "id": 81,
+    "name": "magnemite",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
     "types": [
-      "water",
-      "dark"
+      "electric",
+      "steel"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-11-30T00:56:41.304Z"
+    "totalStats": 325,
+    "grade": "N",
+    "pulledAt": "2026-11-30T09:19:34.574Z"
   },
   "pulls": [
+    {
+      "id": 81,
+      "name": "magnemite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-11-30T09:19:34.574Z"
+    },
     {
       "id": 658,
       "name": "greninja",
@@ -118,18 +130,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-11-27T15:37:20.438Z"
-    },
-    {
-      "id": 1007,
-      "name": "koraidon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
-      "types": [
-        "fighting",
-        "dragon"
-      ],
-      "totalStats": 670,
-      "grade": "SSR",
-      "pulledAt": "2026-11-27T05:44:15.388Z"
     }
   ],
   "pokemon": {
@@ -467,10 +467,10 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-11-17T21:51:01.916Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-17T21:51:01.916Z",
-      "lastPulledAt": "2026-11-17T21:51:01.916Z"
+      "lastPulledAt": "2026-11-30T09:19:34.574Z"
     },
     "83": {
       "id": 83,
