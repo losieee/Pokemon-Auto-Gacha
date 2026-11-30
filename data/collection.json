@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 368,
-  "updatedAt": "2026-11-29T18:53:11.585Z",
+  "totalPulls": 369,
+  "updatedAt": "2026-11-30T00:56:41.304Z",
   "lastPull": {
-    "id": 136,
-    "name": "flareon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+    "id": 658,
+    "name": "greninja",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
     "types": [
-      "fire"
+      "water",
+      "dark"
     ],
-    "totalStats": 525,
+    "totalStats": 530,
     "grade": "SR",
-    "pulledAt": "2026-11-29T18:53:11.585Z"
+    "pulledAt": "2026-11-30T00:56:41.304Z"
   },
   "pulls": [
+    {
+      "id": 658,
+      "name": "greninja",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T00:56:41.304Z"
+    },
     {
       "id": 136,
       "name": "flareon",
@@ -117,18 +130,6 @@
       "totalStats": 670,
       "grade": "SSR",
       "pulledAt": "2026-11-27T05:44:15.388Z"
-    },
-    {
-      "id": 662,
-      "name": "fletchinder",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/662.png",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "totalStats": 382,
-      "grade": "N",
-      "pulledAt": "2026-11-26T23:54:20.518Z"
     }
   ],
   "pokemon": {
@@ -3364,6 +3365,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T08:00:49.722Z",
       "lastPulledAt": "2026-09-25T08:00:49.722Z"
+    },
+    "658": {
+      "id": 658,
+      "name": "greninja",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T00:56:41.304Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T00:56:41.304Z",
+      "lastPulledAt": "2026-11-30T00:56:41.304Z"
     },
     "660": {
       "id": 660,
