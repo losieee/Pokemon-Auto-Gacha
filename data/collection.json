@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-12-02T09:01:46.482Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-03T11:20:17.912Z",
   "lastPull": {
-    "id": 766,
-    "name": "passimian",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
+    "id": 796,
+    "name": "xurkitree",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
     "types": [
-      "fighting"
+      "electric"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-02T09:01:46.482Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-03T11:20:17.912Z"
   },
   "pulls": [
+    {
+      "id": 796,
+      "name": "xurkitree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-03T11:20:17.912Z"
+    },
     {
       "id": 766,
       "name": "passimian",
@@ -118,17 +129,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-11-28T21:27:32.000Z"
-    },
-    {
-      "id": 467,
-      "name": "magmortar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/467.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-11-28T13:53:57.700Z"
     }
   ],
   "pokemon": {
@@ -4004,6 +4004,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-09T12:01:32.228Z",
       "lastPulledAt": "2026-11-09T12:01:32.228Z"
+    },
+    "796": {
+      "id": 796,
+      "name": "xurkitree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-03T11:20:17.912Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-03T11:20:17.912Z",
+      "lastPulledAt": "2026-12-03T11:20:17.912Z"
     },
     "798": {
       "id": 798,
