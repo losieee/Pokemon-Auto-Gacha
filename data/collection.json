@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 376,
-  "updatedAt": "2026-12-04T16:09:22.828Z",
+  "totalPulls": 377,
+  "updatedAt": "2026-12-04T23:10:54.700Z",
   "lastPull": {
-    "id": 777,
-    "name": "togedemaru",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png",
+    "id": 403,
+    "name": "shinx",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png",
     "types": [
-      "electric",
-      "steel"
+      "electric"
     ],
-    "totalStats": 435,
-    "grade": "R",
-    "pulledAt": "2026-12-04T16:09:22.828Z"
+    "totalStats": 263,
+    "grade": "N",
+    "pulledAt": "2026-12-04T23:10:54.700Z"
   },
   "pulls": [
+    {
+      "id": 403,
+      "name": "shinx",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 263,
+      "grade": "N",
+      "pulledAt": "2026-12-04T23:10:54.700Z"
+    },
     {
       "id": 777,
       "name": "togedemaru",
@@ -117,18 +127,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-11-29T18:53:11.585Z"
-    },
-    {
-      "id": 407,
-      "name": "roserade",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/407.png",
-      "types": [
-        "grass",
-        "poison"
-      ],
-      "totalStats": 515,
-      "grade": "SR",
-      "pulledAt": "2026-11-29T10:43:54.836Z"
     }
   ],
   "pokemon": {
@@ -2059,6 +2057,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T21:00:23.332Z",
       "lastPulledAt": "2026-09-29T21:00:23.332Z"
+    },
+    "403": {
+      "id": 403,
+      "name": "shinx",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/403.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 263,
+      "grade": "N",
+      "pulledAt": "2026-12-04T23:10:54.700Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T23:10:54.700Z",
+      "lastPulledAt": "2026-12-04T23:10:54.700Z"
     },
     "404": {
       "id": 404,
