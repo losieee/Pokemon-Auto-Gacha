@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 374,
-  "updatedAt": "2026-12-03T11:20:17.912Z",
+  "totalPulls": 375,
+  "updatedAt": "2026-12-04T07:20:36.968Z",
   "lastPull": {
-    "id": 796,
-    "name": "xurkitree",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+    "id": 134,
+    "name": "vaporeon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
     "types": [
-      "electric"
+      "water"
     ],
-    "totalStats": 570,
+    "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2026-12-03T11:20:17.912Z"
+    "pulledAt": "2026-12-04T07:20:36.968Z"
   },
   "pulls": [
+    {
+      "id": 134,
+      "name": "vaporeon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-04T07:20:36.968Z"
+    },
     {
       "id": 796,
       "name": "xurkitree",
@@ -117,18 +128,6 @@
       "totalStats": 468,
       "grade": "R",
       "pulledAt": "2026-11-29T02:24:51.271Z"
-    },
-    {
-      "id": 112,
-      "name": "rhydon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/112.png",
-      "types": [
-        "ground",
-        "rock"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-11-28T21:27:32.000Z"
     }
   ],
   "pokemon": {
@@ -713,10 +712,10 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-10-07T23:22:43.922Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T23:22:43.922Z",
-      "lastPulledAt": "2026-10-07T23:22:43.922Z"
+      "lastPulledAt": "2026-12-04T07:20:36.968Z"
     },
     "135": {
       "id": 135,
