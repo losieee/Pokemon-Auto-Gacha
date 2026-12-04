@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-04T07:20:36.968Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-04T16:09:22.828Z",
   "lastPull": {
-    "id": 134,
-    "name": "vaporeon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
+    "id": 777,
+    "name": "togedemaru",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png",
     "types": [
-      "water"
+      "electric",
+      "steel"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-04T07:20:36.968Z"
+    "totalStats": 435,
+    "grade": "R",
+    "pulledAt": "2026-12-04T16:09:22.828Z"
   },
   "pulls": [
+    {
+      "id": 777,
+      "name": "togedemaru",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 435,
+      "grade": "R",
+      "pulledAt": "2026-12-04T16:09:22.828Z"
+    },
     {
       "id": 134,
       "name": "vaporeon",
@@ -116,18 +129,6 @@
       "totalStats": 515,
       "grade": "SR",
       "pulledAt": "2026-11-29T10:43:54.836Z"
-    },
-    {
-      "id": 342,
-      "name": "crawdaunt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/342.png",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "totalStats": 468,
-      "grade": "R",
-      "pulledAt": "2026-11-29T02:24:51.271Z"
     }
   ],
   "pokemon": {
@@ -3956,6 +3957,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T13:36:10.530Z",
       "lastPulledAt": "2026-10-07T18:51:02.124Z"
+    },
+    "777": {
+      "id": 777,
+      "name": "togedemaru",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 435,
+      "grade": "R",
+      "pulledAt": "2026-12-04T16:09:22.828Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T16:09:22.828Z",
+      "lastPulledAt": "2026-12-04T16:09:22.828Z"
     },
     "779": {
       "id": 779,
