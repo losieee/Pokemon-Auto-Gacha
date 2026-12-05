@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 378,
-  "updatedAt": "2026-12-05T04:23:16.525Z",
+  "totalPulls": 379,
+  "updatedAt": "2026-12-05T13:33:24.100Z",
   "lastPull": {
-    "id": 950,
-    "name": "klawf",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png",
+    "id": 396,
+    "name": "starly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png",
     "types": [
-      "rock"
+      "normal",
+      "flying"
     ],
-    "totalStats": 450,
-    "grade": "R",
-    "pulledAt": "2026-12-05T04:23:16.525Z"
+    "totalStats": 245,
+    "grade": "N",
+    "pulledAt": "2026-12-05T13:33:24.100Z"
   },
   "pulls": [
+    {
+      "id": 396,
+      "name": "starly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/396.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-05T13:33:24.100Z"
+    },
     {
       "id": 950,
       "name": "klawf",
@@ -115,18 +128,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-11-30T09:19:34.574Z"
-    },
-    {
-      "id": 658,
-      "name": "greninja",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-11-30T00:56:41.304Z"
     }
   ],
   "pokemon": {
@@ -2037,10 +2038,10 @@
       "totalStats": 245,
       "grade": "N",
       "pulledAt": "2026-10-20T15:42:41.744Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-20T15:42:41.744Z",
-      "lastPulledAt": "2026-11-03T03:43:13.322Z"
+      "lastPulledAt": "2026-12-05T13:33:24.100Z"
     },
     "397": {
       "id": 397,
