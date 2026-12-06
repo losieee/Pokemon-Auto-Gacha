@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-05T21:27:15.553Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-06T02:31:51.461Z",
   "lastPull": {
-    "id": 869,
-    "name": "alcremie",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/869.png",
+    "id": 389,
+    "name": "torterra",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png",
     "types": [
-      "fairy"
+      "grass",
+      "ground"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-05T21:27:15.553Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-06T02:31:51.461Z"
   },
   "pulls": [
+    {
+      "id": 389,
+      "name": "torterra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png",
+      "types": [
+        "grass",
+        "ground"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T02:31:51.461Z"
+    },
     {
       "id": 869,
       "name": "alcremie",
@@ -114,18 +127,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-01T11:13:19.714Z"
-    },
-    {
-      "id": 581,
-      "name": "swanna",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 473,
-      "grade": "R",
-      "pulledAt": "2026-11-30T22:42:36.092Z"
     }
   ],
   "pokemon": {
@@ -1994,6 +1995,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T13:38:39.136Z",
       "lastPulledAt": "2026-10-31T23:50:30.957Z"
+    },
+    "389": {
+      "id": 389,
+      "name": "torterra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png",
+      "types": [
+        "grass",
+        "ground"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T02:31:51.461Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T02:31:51.461Z",
+      "lastPulledAt": "2026-12-06T02:31:51.461Z"
     },
     "390": {
       "id": 390,
