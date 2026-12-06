@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-06T02:31:51.461Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-06T10:48:04.939Z",
   "lastPull": {
-    "id": 389,
-    "name": "torterra",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png",
+    "id": 443,
+    "name": "gible",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png",
     "types": [
-      "grass",
+      "dragon",
       "ground"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-06T02:31:51.461Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-06T10:48:04.939Z"
   },
   "pulls": [
+    {
+      "id": 443,
+      "name": "gible",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-06T10:48:04.939Z"
+    },
     {
       "id": 389,
       "name": "torterra",
@@ -116,17 +128,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-02T09:01:46.482Z"
-    },
-    {
-      "id": 241,
-      "name": "miltank",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-01T11:13:19.714Z"
     }
   ],
   "pokemon": {
@@ -2301,10 +2302,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-09-21T14:10:46.068Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T14:10:46.068Z",
-      "lastPulledAt": "2026-09-21T14:10:46.068Z"
+      "lastPulledAt": "2026-12-06T10:48:04.939Z"
     },
     "444": {
       "id": 444,
