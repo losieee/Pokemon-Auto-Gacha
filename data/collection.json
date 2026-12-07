@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 384,
-  "updatedAt": "2026-12-07T00:46:56.897Z",
+  "totalPulls": 385,
+  "updatedAt": "2026-12-07T09:00:27.500Z",
   "lastPull": {
-    "id": 907,
-    "name": "floragato",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+    "id": 462,
+    "name": "magnezone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
     "types": [
-      "grass"
+      "electric",
+      "steel"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-07T00:46:56.897Z"
+    "totalStats": 535,
+    "grade": "SR",
+    "pulledAt": "2026-12-07T09:00:27.500Z"
   },
   "pulls": [
+    {
+      "id": 462,
+      "name": "magnezone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T09:00:27.500Z"
+    },
     {
       "id": 907,
       "name": "floragato",
@@ -117,17 +130,6 @@
       "totalStats": 435,
       "grade": "R",
       "pulledAt": "2026-12-04T16:09:22.828Z"
-    },
-    {
-      "id": 134,
-      "name": "vaporeon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/134.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-04T07:20:36.968Z"
     }
   ],
   "pokemon": {
@@ -2338,6 +2340,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T04:03:28.807Z",
       "lastPulledAt": "2026-09-29T04:03:28.807Z"
+    },
+    "462": {
+      "id": 462,
+      "name": "magnezone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T09:00:27.500Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T09:00:27.500Z",
+      "lastPulledAt": "2026-12-07T09:00:27.500Z"
     },
     "463": {
       "id": 463,
