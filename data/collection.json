@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 383,
-  "updatedAt": "2026-12-06T18:54:12.996Z",
+  "totalPulls": 384,
+  "updatedAt": "2026-12-07T00:46:56.897Z",
   "lastPull": {
-    "id": 805,
-    "name": "stakataka",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png",
+    "id": 907,
+    "name": "floragato",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
     "types": [
-      "rock",
-      "steel"
+      "grass"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-06T18:54:12.996Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-07T00:46:56.897Z"
   },
   "pulls": [
+    {
+      "id": 907,
+      "name": "floragato",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-07T00:46:56.897Z"
+    },
     {
       "id": 805,
       "name": "stakataka",
@@ -118,17 +128,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-04T07:20:36.968Z"
-    },
-    {
-      "id": 796,
-      "name": "xurkitree",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-03T11:20:17.912Z"
     }
   ],
   "pokemon": {
@@ -4550,6 +4549,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T00:41:48.179Z",
       "lastPulledAt": "2026-10-04T00:41:48.179Z"
+    },
+    "907": {
+      "id": 907,
+      "name": "floragato",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-07T00:46:56.897Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T00:46:56.897Z",
+      "lastPulledAt": "2026-12-07T00:46:56.897Z"
     },
     "913": {
       "id": 913,
