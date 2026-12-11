@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 392,
-  "updatedAt": "2026-12-11T00:34:53.090Z",
+  "totalPulls": 393,
+  "updatedAt": "2026-12-11T15:40:44.571Z",
   "lastPull": {
-    "id": 99,
-    "name": "kingler",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+    "id": 474,
+    "name": "porygon-z",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
     "types": [
-      "water"
+      "normal"
     ],
-    "totalStats": 475,
-    "grade": "R",
-    "pulledAt": "2026-12-11T00:34:53.090Z"
+    "totalStats": 535,
+    "grade": "SR",
+    "pulledAt": "2026-12-11T15:40:44.571Z"
   },
   "pulls": [
+    {
+      "id": 474,
+      "name": "porygon-z",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-11T15:40:44.571Z"
+    },
     {
       "id": 99,
       "name": "kingler",
@@ -113,18 +124,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-07T00:46:56.897Z"
-    },
-    {
-      "id": 805,
-      "name": "stakataka",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png",
-      "types": [
-        "rock",
-        "steel"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T18:54:12.996Z"
     }
   ],
   "pokemon": {
@@ -2520,6 +2519,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-12T10:03:29.930Z",
       "lastPulledAt": "2026-11-12T10:03:29.930Z"
+    },
+    "474": {
+      "id": 474,
+      "name": "porygon-z",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-11T15:40:44.571Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T15:40:44.571Z",
+      "lastPulledAt": "2026-12-11T15:40:44.571Z"
     },
     "475": {
       "id": 475,
