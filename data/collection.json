@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-12-10T07:33:18.258Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-12-11T00:34:53.090Z",
   "lastPull": {
-    "id": 295,
-    "name": "exploud",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/295.png",
+    "id": 99,
+    "name": "kingler",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
     "types": [
-      "normal"
+      "water"
     ],
-    "totalStats": 490,
+    "totalStats": 475,
     "grade": "R",
-    "pulledAt": "2026-12-10T07:33:18.258Z"
+    "pulledAt": "2026-12-11T00:34:53.090Z"
   },
   "pulls": [
+    {
+      "id": 99,
+      "name": "kingler",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-11T00:34:53.090Z"
+    },
     {
       "id": 295,
       "name": "exploud",
@@ -114,18 +125,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-06T18:54:12.996Z"
-    },
-    {
-      "id": 443,
-      "name": "gible",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png",
-      "types": [
-        "dragon",
-        "ground"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-06T10:48:04.939Z"
     }
   ],
   "pokemon": {
@@ -530,6 +529,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-31T20:50:23.949Z",
       "lastPulledAt": "2026-10-31T20:50:23.949Z"
+    },
+    "99": {
+      "id": 99,
+      "name": "kingler",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-11T00:34:53.090Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T00:34:53.090Z",
+      "lastPulledAt": "2026-12-11T00:34:53.090Z"
     },
     "105": {
       "id": 105,
