@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 394,
-  "updatedAt": "2026-12-12T07:52:06.655Z",
+  "totalPulls": 395,
+  "updatedAt": "2026-12-12T23:29:06.192Z",
   "lastPull": {
-    "id": 608,
-    "name": "lampent",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
+    "id": 197,
+    "name": "umbreon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
     "types": [
-      "ghost",
-      "fire"
+      "dark"
     ],
-    "totalStats": 370,
-    "grade": "N",
-    "pulledAt": "2026-12-12T07:52:06.655Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-12T23:29:06.192Z"
   },
   "pulls": [
+    {
+      "id": 197,
+      "name": "umbreon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-12T23:29:06.192Z"
+    },
     {
       "id": 608,
       "name": "lampent",
@@ -114,18 +124,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-12-07T22:44:01.833Z"
-    },
-    {
-      "id": 462,
-      "name": "magnezone",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
-      "types": [
-        "electric",
-        "steel"
-      ],
-      "totalStats": 535,
-      "grade": "SR",
-      "pulledAt": "2026-12-07T09:00:27.500Z"
     }
   ],
   "pokemon": {
@@ -1113,6 +1111,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-04T03:12:18.247Z",
       "lastPulledAt": "2026-11-04T03:12:18.247Z"
+    },
+    "197": {
+      "id": 197,
+      "name": "umbreon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-12T23:29:06.192Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-12T23:29:06.192Z",
+      "lastPulledAt": "2026-12-12T23:29:06.192Z"
     },
     "198": {
       "id": 198,
