@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-12-11T15:40:44.571Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-12-12T07:52:06.655Z",
   "lastPull": {
-    "id": 474,
-    "name": "porygon-z",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/474.png",
+    "id": 608,
+    "name": "lampent",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
     "types": [
-      "normal"
+      "ghost",
+      "fire"
     ],
-    "totalStats": 535,
-    "grade": "SR",
-    "pulledAt": "2026-12-11T15:40:44.571Z"
+    "totalStats": 370,
+    "grade": "N",
+    "pulledAt": "2026-12-12T07:52:06.655Z"
   },
   "pulls": [
+    {
+      "id": 608,
+      "name": "lampent",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
+      "types": [
+        "ghost",
+        "fire"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2026-12-12T07:52:06.655Z"
+    },
     {
       "id": 474,
       "name": "porygon-z",
@@ -113,17 +126,6 @@
       "totalStats": 535,
       "grade": "SR",
       "pulledAt": "2026-12-07T09:00:27.500Z"
-    },
-    {
-      "id": 907,
-      "name": "floragato",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-07T00:46:56.897Z"
     }
   ],
   "pokemon": {
@@ -3261,6 +3263,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T20:09:32.073Z",
       "lastPulledAt": "2026-11-07T20:09:32.073Z"
+    },
+    "608": {
+      "id": 608,
+      "name": "lampent",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/608.png",
+      "types": [
+        "ghost",
+        "fire"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2026-12-12T07:52:06.655Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-12T07:52:06.655Z",
+      "lastPulledAt": "2026-12-12T07:52:06.655Z"
     },
     "609": {
       "id": 609,
