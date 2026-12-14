@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 396,
-  "updatedAt": "2026-12-13T10:09:51.020Z",
+  "totalPulls": 397,
+  "updatedAt": "2026-12-14T01:51:03.129Z",
   "lastPull": {
-    "id": 596,
-    "name": "galvantula",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/596.png",
+    "id": 248,
+    "name": "tyranitar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
     "types": [
-      "bug",
-      "electric"
+      "rock",
+      "dark"
     ],
-    "totalStats": 472,
-    "grade": "R",
-    "pulledAt": "2026-12-13T10:09:51.020Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-14T01:51:03.129Z"
   },
   "pulls": [
+    {
+      "id": 248,
+      "name": "tyranitar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
+      "types": [
+        "rock",
+        "dark"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-14T01:51:03.129Z"
+    },
     {
       "id": 596,
       "name": "galvantula",
@@ -115,17 +127,6 @@
       "totalStats": 425,
       "grade": "R",
       "pulledAt": "2026-12-08T19:52:29.427Z"
-    },
-    {
-      "id": 932,
-      "name": "nacli",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 280,
-      "grade": "N",
-      "pulledAt": "2026-12-08T07:52:53.772Z"
     }
   ],
   "pokemon": {
@@ -1390,6 +1391,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-06T15:51:39.671Z",
       "lastPulledAt": "2026-10-22T15:34:52.758Z"
+    },
+    "248": {
+      "id": 248,
+      "name": "tyranitar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
+      "types": [
+        "rock",
+        "dark"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-14T01:51:03.129Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-14T01:51:03.129Z",
+      "lastPulledAt": "2026-12-14T01:51:03.129Z"
     },
     "249": {
       "id": 249,
