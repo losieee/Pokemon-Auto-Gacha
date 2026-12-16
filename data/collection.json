@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-16T06:19:48.707Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-16T17:24:01.273Z",
   "lastPull": {
-    "id": 18,
-    "name": "pidgeot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+    "id": 181,
+    "name": "ampharos",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png",
     "types": [
-      "normal",
-      "flying"
+      "electric"
     ],
-    "totalStats": 479,
-    "grade": "R",
-    "pulledAt": "2026-12-16T06:19:48.707Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-16T17:24:01.273Z"
   },
   "pulls": [
+    {
+      "id": 181,
+      "name": "ampharos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T17:24:01.273Z"
+    },
     {
       "id": 18,
       "name": "pidgeot",
@@ -118,17 +128,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-12-11T00:34:53.090Z"
-    },
-    {
-      "id": 295,
-      "name": "exploud",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/295.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-10T07:33:18.258Z"
     }
   ],
   "pokemon": {
@@ -1008,6 +1007,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T09:40:35.003Z",
       "lastPulledAt": "2026-10-16T09:40:35.003Z"
+    },
+    "181": {
+      "id": 181,
+      "name": "ampharos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/181.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T17:24:01.273Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T17:24:01.273Z",
+      "lastPulledAt": "2026-12-16T17:24:01.273Z"
     },
     "182": {
       "id": 182,
