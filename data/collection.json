@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-17T20:44:21.902Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-17T23:54:13.952Z",
   "lastPull": {
-    "id": 61,
-    "name": "poliwhirl",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png",
+    "id": 12,
+    "name": "butterfree",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
     "types": [
-      "water"
+      "bug",
+      "flying"
     ],
-    "totalStats": 385,
+    "totalStats": 395,
     "grade": "N",
-    "pulledAt": "2026-12-17T20:44:21.902Z"
+    "pulledAt": "2026-12-17T23:54:13.952Z"
   },
   "pulls": [
+    {
+      "id": 12,
+      "name": "butterfree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-17T23:54:13.952Z"
+    },
     {
       "id": 61,
       "name": "poliwhirl",
@@ -115,18 +128,6 @@
       "totalStats": 455,
       "grade": "R",
       "pulledAt": "2026-12-14T16:32:43.327Z"
-    },
-    {
-      "id": 248,
-      "name": "tyranitar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
-      "types": [
-        "rock",
-        "dark"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-14T01:51:03.129Z"
     }
   ],
   "pokemon": {
@@ -191,6 +192,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T23:17:26.202Z",
       "lastPulledAt": "2026-10-26T06:22:25.490Z"
+    },
+    "12": {
+      "id": 12,
+      "name": "butterfree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-17T23:54:13.952Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T23:54:13.952Z",
+      "lastPulledAt": "2026-12-17T23:54:13.952Z"
     },
     "13": {
       "id": 13,
