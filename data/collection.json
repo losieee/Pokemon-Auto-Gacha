@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 407,
-  "updatedAt": "2026-12-17T23:54:13.952Z",
+  "totalPulls": 408,
+  "updatedAt": "2026-12-18T03:03:15.719Z",
   "lastPull": {
-    "id": 12,
-    "name": "butterfree",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+    "id": 184,
+    "name": "azumarill",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
     "types": [
-      "bug",
-      "flying"
+      "water",
+      "fairy"
     ],
-    "totalStats": 395,
-    "grade": "N",
-    "pulledAt": "2026-12-17T23:54:13.952Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-18T03:03:15.719Z"
   },
   "pulls": [
+    {
+      "id": 184,
+      "name": "azumarill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-18T03:03:15.719Z"
+    },
     {
       "id": 12,
       "name": "butterfree",
@@ -117,17 +129,6 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-12-15T12:58:28.560Z"
-    },
-    {
-      "id": 828,
-      "name": "thievul",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/828.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-14T16:32:43.327Z"
     }
   ],
   "pokemon": {
@@ -1068,6 +1069,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T15:33:05.572Z",
       "lastPulledAt": "2026-11-25T23:22:14.453Z"
+    },
+    "184": {
+      "id": 184,
+      "name": "azumarill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-18T03:03:15.719Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T03:03:15.719Z",
+      "lastPulledAt": "2026-12-18T03:03:15.719Z"
     },
     "187": {
       "id": 187,
