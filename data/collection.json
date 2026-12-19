@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-19T14:36:18.627Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-19T18:45:14.768Z",
   "lastPull": {
-    "id": 45,
-    "name": "vileplume",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+    "id": 445,
+    "name": "garchomp",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
     "types": [
-      "grass",
-      "poison"
+      "dragon",
+      "ground"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-19T14:36:18.627Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-19T18:45:14.768Z"
   },
   "pulls": [
+    {
+      "id": 445,
+      "name": "garchomp",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-19T18:45:14.768Z"
+    },
     {
       "id": 45,
       "name": "vileplume",
@@ -118,17 +130,6 @@
       "totalStats": 395,
       "grade": "N",
       "pulledAt": "2026-12-17T23:54:13.952Z"
-    },
-    {
-      "id": 61,
-      "name": "poliwhirl",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 385,
-      "grade": "N",
-      "pulledAt": "2026-12-17T20:44:21.902Z"
     }
   ],
   "pokemon": {
@@ -2535,10 +2536,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-09-29T04:03:28.807Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T04:03:28.807Z",
-      "lastPulledAt": "2026-09-29T04:03:28.807Z"
+      "lastPulledAt": "2026-12-19T18:45:14.768Z"
     },
     "462": {
       "id": 462,
