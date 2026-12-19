@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 413,
-  "updatedAt": "2026-12-19T02:42:05.894Z",
+  "totalPulls": 414,
+  "updatedAt": "2026-12-19T08:38:16.647Z",
   "lastPull": {
-    "id": 264,
-    "name": "linoone",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png",
+    "id": 1016,
+    "name": "fezandipiti",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
     "types": [
-      "normal"
+      "poison",
+      "fairy"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-19T02:42:05.894Z"
+    "totalStats": 555,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T08:38:16.647Z"
   },
   "pulls": [
+    {
+      "id": 1016,
+      "name": "fezandipiti",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
+      "types": [
+        "poison",
+        "fairy"
+      ],
+      "totalStats": 555,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T08:38:16.647Z"
+    },
     {
       "id": 264,
       "name": "linoone",
@@ -115,17 +128,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-17T16:37:15.544Z"
-    },
-    {
-      "id": 725,
-      "name": "litten",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-12-17T10:13:23.897Z"
     }
   ],
   "pokemon": {
@@ -5409,10 +5411,10 @@
       "totalStats": 555,
       "grade": "SR",
       "pulledAt": "2026-10-24T16:53:44.507Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T16:53:44.507Z",
-      "lastPulledAt": "2026-10-24T16:53:44.507Z"
+      "lastPulledAt": "2026-12-19T08:38:16.647Z"
     },
     "1017": {
       "id": 1017,
