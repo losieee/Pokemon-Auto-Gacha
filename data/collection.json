@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 414,
-  "updatedAt": "2026-12-19T08:38:16.647Z",
+  "totalPulls": 415,
+  "updatedAt": "2026-12-19T14:36:18.627Z",
   "lastPull": {
-    "id": 1016,
-    "name": "fezandipiti",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
+    "id": 45,
+    "name": "vileplume",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
     "types": [
-      "poison",
-      "fairy"
+      "grass",
+      "poison"
     ],
-    "totalStats": 555,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T08:38:16.647Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-19T14:36:18.627Z"
   },
   "pulls": [
+    {
+      "id": 45,
+      "name": "vileplume",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-19T14:36:18.627Z"
+    },
     {
       "id": 1016,
       "name": "fezandipiti",
@@ -117,17 +129,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-17T20:44:21.902Z"
-    },
-    {
-      "id": 26,
-      "name": "raichu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-17T16:37:15.544Z"
     }
   ],
   "pokemon": {
@@ -362,6 +363,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T19:08:01.378Z",
       "lastPulledAt": "2026-10-24T19:08:01.378Z"
+    },
+    "45": {
+      "id": 45,
+      "name": "vileplume",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-19T14:36:18.627Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T14:36:18.627Z",
+      "lastPulledAt": "2026-12-19T14:36:18.627Z"
     },
     "48": {
       "id": 48,
