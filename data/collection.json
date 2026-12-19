@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-18T23:42:54.415Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-19T02:42:05.894Z",
   "lastPull": {
-    "id": 502,
-    "name": "dewott",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/502.png",
+    "id": 264,
+    "name": "linoone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png",
     "types": [
-      "water"
+      "normal"
     ],
-    "totalStats": 413,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-18T23:42:54.415Z"
+    "pulledAt": "2026-12-19T02:42:05.894Z"
   },
   "pulls": [
+    {
+      "id": 264,
+      "name": "linoone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-19T02:42:05.894Z"
+    },
     {
       "id": 502,
       "name": "dewott",
@@ -115,17 +126,6 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-12-17T10:13:23.897Z"
-    },
-    {
-      "id": 879,
-      "name": "copperajah",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/879.png",
-      "types": [
-        "steel"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T03:24:40.556Z"
     }
   ],
   "pokemon": {
@@ -1546,6 +1546,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T17:58:03.715Z",
       "lastPulledAt": "2026-09-24T17:58:03.715Z"
+    },
+    "264": {
+      "id": 264,
+      "name": "linoone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/264.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-19T02:42:05.894Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T02:42:05.894Z",
+      "lastPulledAt": "2026-12-19T02:42:05.894Z"
     },
     "273": {
       "id": 273,
