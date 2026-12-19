@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-19T18:45:14.768Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-19T21:42:48.853Z",
   "lastPull": {
-    "id": 445,
-    "name": "garchomp",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
+    "id": 151,
+    "name": "mew",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
     "types": [
-      "dragon",
-      "ground"
+      "psychic"
     ],
     "totalStats": 600,
     "grade": "SSR",
-    "pulledAt": "2026-12-19T18:45:14.768Z"
+    "pulledAt": "2026-12-19T21:42:48.853Z"
   },
   "pulls": [
+    {
+      "id": 151,
+      "name": "mew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-19T21:42:48.853Z"
+    },
     {
       "id": 445,
       "name": "garchomp",
@@ -118,18 +128,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-18T03:03:15.719Z"
-    },
-    {
-      "id": 12,
-      "name": "butterfree",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 395,
-      "grade": "N",
-      "pulledAt": "2026-12-17T23:54:13.952Z"
     }
   ],
   "pokemon": {
@@ -867,10 +865,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-11-20T16:23:10.866Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-20T16:23:10.866Z",
-      "lastPulledAt": "2026-11-20T16:23:10.866Z"
+      "lastPulledAt": "2026-12-19T21:42:48.853Z"
     },
     "152": {
       "id": 152,
