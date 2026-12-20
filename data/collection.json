@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 417,
-  "updatedAt": "2026-12-19T21:42:48.853Z",
+  "totalPulls": 418,
+  "updatedAt": "2026-12-20T00:03:07.610Z",
   "lastPull": {
-    "id": 151,
-    "name": "mew",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/151.png",
+    "id": 903,
+    "name": "sneasler",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/903.png",
     "types": [
-      "psychic"
+      "fighting",
+      "poison"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-19T21:42:48.853Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T00:03:07.610Z"
   },
   "pulls": [
+    {
+      "id": 903,
+      "name": "sneasler",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/903.png",
+      "types": [
+        "fighting",
+        "poison"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T00:03:07.610Z"
+    },
     {
       "id": 151,
       "name": "mew",
@@ -116,18 +129,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-18T09:24:31.642Z"
-    },
-    {
-      "id": 184,
-      "name": "azumarill",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-18T03:03:15.719Z"
     }
   ],
   "pokemon": {
@@ -4898,10 +4899,10 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-10-04T00:41:48.179Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T00:41:48.179Z",
-      "lastPulledAt": "2026-10-04T00:41:48.179Z"
+      "lastPulledAt": "2026-12-20T00:03:07.610Z"
     },
     "907": {
       "id": 907,
