@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 428,
-  "updatedAt": "2026-12-22T04:07:23.699Z",
+  "totalPulls": 429,
+  "updatedAt": "2026-12-22T11:25:00.784Z",
   "lastPull": {
-    "id": 894,
-    "name": "regieleki",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png",
+    "id": 172,
+    "name": "pichu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
     "types": [
       "electric"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-22T04:07:23.699Z"
+    "totalStats": 205,
+    "grade": "N",
+    "pulledAt": "2026-12-22T11:25:00.784Z"
   },
   "pulls": [
+    {
+      "id": 172,
+      "name": "pichu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 205,
+      "grade": "N",
+      "pulledAt": "2026-12-22T11:25:00.784Z"
+    },
     {
       "id": 894,
       "name": "regieleki",
@@ -115,17 +126,6 @@
       "totalStats": 660,
       "grade": "SSR",
       "pulledAt": "2026-12-20T10:26:13.504Z"
-    },
-    {
-      "id": 38,
-      "name": "ninetales",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T04:45:44.652Z"
     }
   ],
   "pokemon": {
@@ -1017,10 +1017,10 @@
       "totalStats": 205,
       "grade": "N",
       "pulledAt": "2026-09-23T09:53:29.488Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T09:53:29.488Z",
-      "lastPulledAt": "2026-09-23T09:53:29.488Z"
+      "lastPulledAt": "2026-12-22T11:25:00.784Z"
     },
     "175": {
       "id": 175,
