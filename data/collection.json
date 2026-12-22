@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 429,
-  "updatedAt": "2026-12-22T11:25:00.784Z",
+  "totalPulls": 430,
+  "updatedAt": "2026-12-22T18:04:31.256Z",
   "lastPull": {
-    "id": 172,
-    "name": "pichu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
+    "id": 763,
+    "name": "tsareena",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
     "types": [
-      "electric"
+      "grass"
     ],
-    "totalStats": 205,
-    "grade": "N",
-    "pulledAt": "2026-12-22T11:25:00.784Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-22T18:04:31.256Z"
   },
   "pulls": [
+    {
+      "id": 763,
+      "name": "tsareena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T18:04:31.256Z"
+    },
     {
       "id": 172,
       "name": "pichu",
@@ -115,17 +126,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-20T15:44:03.781Z"
-    },
-    {
-      "id": 889,
-      "name": "zamazenta",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/889.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 660,
-      "grade": "SSR",
-      "pulledAt": "2026-12-20T10:26:13.504Z"
     }
   ],
   "pokemon": {
@@ -4291,6 +4291,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-13T11:28:08.764Z",
       "lastPulledAt": "2026-11-13T11:28:08.764Z"
+    },
+    "763": {
+      "id": 763,
+      "name": "tsareena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T18:04:31.256Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T18:04:31.256Z",
+      "lastPulledAt": "2026-12-22T18:04:31.256Z"
     },
     "766": {
       "id": 766,
