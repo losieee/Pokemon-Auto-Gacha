@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 431,
-  "updatedAt": "2026-12-22T22:56:29.423Z",
+  "totalPulls": 432,
+  "updatedAt": "2026-12-23T03:00:23.301Z",
   "lastPull": {
-    "id": 723,
-    "name": "dartrix",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
+    "id": 864,
+    "name": "cursola",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png",
     "types": [
-      "grass",
-      "flying"
+      "ghost"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-22T22:56:29.423Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-23T03:00:23.301Z"
   },
   "pulls": [
+    {
+      "id": 864,
+      "name": "cursola",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T03:00:23.301Z"
+    },
     {
       "id": 723,
       "name": "dartrix",
@@ -115,18 +125,6 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-12-20T22:45:02.699Z"
-    },
-    {
-      "id": 1020,
-      "name": "gouging-fire",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1020.png",
-      "types": [
-        "fire",
-        "dragon"
-      ],
-      "totalStats": 590,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T19:35:58.290Z"
     }
   ],
   "pokemon": {
@@ -4788,6 +4786,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T19:02:43.082Z",
       "lastPulledAt": "2026-10-18T16:33:16.419Z"
+    },
+    "864": {
+      "id": 864,
+      "name": "cursola",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T03:00:23.301Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T03:00:23.301Z",
+      "lastPulledAt": "2026-12-23T03:00:23.301Z"
     },
     "866": {
       "id": 866,
