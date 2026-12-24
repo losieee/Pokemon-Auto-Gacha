@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 438,
-  "updatedAt": "2026-12-24T15:38:24.056Z",
+  "totalPulls": 439,
+  "updatedAt": "2026-12-24T20:49:56.814Z",
   "lastPull": {
-    "id": 787,
-    "name": "tapu-bulu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
+    "id": 852,
+    "name": "clobbopus",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png",
     "types": [
-      "grass",
-      "fairy"
+      "fighting"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T15:38:24.056Z"
+    "totalStats": 310,
+    "grade": "N",
+    "pulledAt": "2026-12-24T20:49:56.814Z"
   },
   "pulls": [
+    {
+      "id": 852,
+      "name": "clobbopus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-24T20:49:56.814Z"
+    },
     {
       "id": 787,
       "name": "tapu-bulu",
@@ -117,17 +127,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-22T18:04:31.256Z"
-    },
-    {
-      "id": 172,
-      "name": "pichu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/172.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 205,
-      "grade": "N",
-      "pulledAt": "2026-12-22T11:25:00.784Z"
     }
   ],
   "pokemon": {
@@ -4785,10 +4784,10 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-11-27T23:42:23.739Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-27T23:42:23.739Z",
-      "lastPulledAt": "2026-11-27T23:42:23.739Z"
+      "lastPulledAt": "2026-12-24T20:49:56.814Z"
     },
     "855": {
       "id": 855,
