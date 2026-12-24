@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-24T08:07:04.373Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-24T15:38:24.056Z",
   "lastPull": {
-    "id": 201,
-    "name": "unown",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png",
+    "id": 787,
+    "name": "tapu-bulu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
     "types": [
-      "psychic"
+      "grass",
+      "fairy"
     ],
-    "totalStats": 336,
-    "grade": "N",
-    "pulledAt": "2026-12-24T08:07:04.373Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-24T15:38:24.056Z"
   },
   "pulls": [
+    {
+      "id": 787,
+      "name": "tapu-bulu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T15:38:24.056Z"
+    },
     {
       "id": 201,
       "name": "unown",
@@ -115,17 +128,6 @@
       "totalStats": 205,
       "grade": "N",
       "pulledAt": "2026-12-22T11:25:00.784Z"
-    },
-    {
-      "id": 894,
-      "name": "regieleki",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T04:07:23.699Z"
     }
   ],
   "pokemon": {
@@ -4493,6 +4495,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-09T12:01:32.228Z",
       "lastPulledAt": "2026-11-09T12:01:32.228Z"
+    },
+    "787": {
+      "id": 787,
+      "name": "tapu-bulu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T15:38:24.056Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T15:38:24.056Z",
+      "lastPulledAt": "2026-12-24T15:38:24.056Z"
     },
     "796": {
       "id": 796,
