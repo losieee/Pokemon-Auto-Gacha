@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 439,
-  "updatedAt": "2026-12-24T20:49:56.814Z",
+  "totalPulls": 440,
+  "updatedAt": "2026-12-25T00:52:58.144Z",
   "lastPull": {
-    "id": 852,
-    "name": "clobbopus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png",
+    "id": 417,
+    "name": "pachirisu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png",
     "types": [
-      "fighting"
+      "electric"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-24T20:49:56.814Z"
+    "totalStats": 405,
+    "grade": "R",
+    "pulledAt": "2026-12-25T00:52:58.144Z"
   },
   "pulls": [
+    {
+      "id": 417,
+      "name": "pachirisu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-25T00:52:58.144Z"
+    },
     {
       "id": 852,
       "name": "clobbopus",
@@ -116,17 +127,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-22T22:56:29.423Z"
-    },
-    {
-      "id": 763,
-      "name": "tsareena",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T18:04:31.256Z"
     }
   ],
   "pokemon": {
@@ -2489,6 +2489,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T01:59:05.099Z",
       "lastPulledAt": "2026-10-03T01:59:05.099Z"
+    },
+    "417": {
+      "id": 417,
+      "name": "pachirisu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-25T00:52:58.144Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T00:52:58.144Z",
+      "lastPulledAt": "2026-12-25T00:52:58.144Z"
     },
     "420": {
       "id": 420,
