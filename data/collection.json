@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-25T00:52:58.144Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-25T07:11:57.138Z",
   "lastPull": {
-    "id": 417,
-    "name": "pachirisu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png",
+    "id": 766,
+    "name": "passimian",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
     "types": [
-      "electric"
+      "fighting"
     ],
-    "totalStats": 405,
+    "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2026-12-25T00:52:58.144Z"
+    "pulledAt": "2026-12-25T07:11:57.138Z"
   },
   "pulls": [
+    {
+      "id": 766,
+      "name": "passimian",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-25T07:11:57.138Z"
+    },
     {
       "id": 417,
       "name": "pachirisu",
@@ -115,18 +126,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-23T03:00:23.301Z"
-    },
-    {
-      "id": 723,
-      "name": "dartrix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
-      "types": [
-        "grass",
-        "flying"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-22T22:56:29.423Z"
     }
   ],
   "pokemon": {
@@ -4364,10 +4363,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-02T09:01:46.482Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-02T09:01:46.482Z",
-      "lastPulledAt": "2026-12-02T09:01:46.482Z"
+      "lastPulledAt": "2026-12-25T07:11:57.138Z"
     },
     "770": {
       "id": 770,
