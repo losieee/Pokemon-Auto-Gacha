@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 442,
-  "updatedAt": "2026-12-25T14:47:47.163Z",
+  "totalPulls": 443,
+  "updatedAt": "2026-12-25T20:14:28.754Z",
   "lastPull": {
-    "id": 744,
-    "name": "rockruff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png",
+    "id": 664,
+    "name": "scatterbug",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
     "types": [
-      "rock"
+      "bug"
     ],
-    "totalStats": 280,
+    "totalStats": 200,
     "grade": "N",
-    "pulledAt": "2026-12-25T14:47:47.163Z"
+    "pulledAt": "2026-12-25T20:14:28.754Z"
   },
   "pulls": [
+    {
+      "id": 664,
+      "name": "scatterbug",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 200,
+      "grade": "N",
+      "pulledAt": "2026-12-25T20:14:28.754Z"
+    },
     {
       "id": 744,
       "name": "rockruff",
@@ -115,17 +126,6 @@
       "totalStats": 205,
       "grade": "N",
       "pulledAt": "2026-12-23T16:53:17.097Z"
-    },
-    {
-      "id": 906,
-      "name": "sprigatito",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-23T09:48:33.126Z"
     }
   ],
   "pokemon": {
@@ -3855,6 +3855,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T08:55:39.993Z",
       "lastPulledAt": "2026-11-26T23:54:20.518Z"
+    },
+    "664": {
+      "id": 664,
+      "name": "scatterbug",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 200,
+      "grade": "N",
+      "pulledAt": "2026-12-25T20:14:28.754Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T20:14:28.754Z",
+      "lastPulledAt": "2026-12-25T20:14:28.754Z"
     },
     "669": {
       "id": 669,
