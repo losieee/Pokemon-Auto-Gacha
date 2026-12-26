@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 448,
-  "updatedAt": "2026-12-26T20:35:25.318Z",
+  "totalPulls": 449,
+  "updatedAt": "2026-12-26T23:58:01.112Z",
   "lastPull": {
-    "id": 673,
-    "name": "gogoat",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+    "id": 907,
+    "name": "floragato",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
     "types": [
       "grass"
     ],
-    "totalStats": 531,
-    "grade": "SR",
-    "pulledAt": "2026-12-26T20:35:25.318Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-26T23:58:01.112Z"
   },
   "pulls": [
+    {
+      "id": 907,
+      "name": "floragato",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-26T23:58:01.112Z"
+    },
     {
       "id": 673,
       "name": "gogoat",
@@ -113,17 +124,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-25T00:52:58.144Z"
-    },
-    {
-      "id": 852,
-      "name": "clobbopus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/852.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-24T20:49:56.814Z"
     }
   ],
   "pokemon": {
@@ -5198,10 +5198,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-07T00:46:56.897Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-07T00:46:56.897Z",
-      "lastPulledAt": "2026-12-07T00:46:56.897Z"
+      "lastPulledAt": "2026-12-26T23:58:01.112Z"
     },
     "913": {
       "id": 913,
