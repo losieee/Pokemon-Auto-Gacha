@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 443,
-  "updatedAt": "2026-12-25T20:14:28.754Z",
+  "totalPulls": 444,
+  "updatedAt": "2026-12-26T00:00:04.046Z",
   "lastPull": {
-    "id": 664,
-    "name": "scatterbug",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
+    "id": 184,
+    "name": "azumarill",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
     "types": [
-      "bug"
+      "water",
+      "fairy"
     ],
-    "totalStats": 200,
-    "grade": "N",
-    "pulledAt": "2026-12-25T20:14:28.754Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-26T00:00:04.046Z"
   },
   "pulls": [
+    {
+      "id": 184,
+      "name": "azumarill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-26T00:00:04.046Z"
+    },
     {
       "id": 664,
       "name": "scatterbug",
@@ -115,17 +128,6 @@
       "totalStats": 400,
       "grade": "R",
       "pulledAt": "2026-12-23T21:41:35.356Z"
-    },
-    {
-      "id": 268,
-      "name": "cascoon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 205,
-      "grade": "N",
-      "pulledAt": "2026-12-23T16:53:17.097Z"
     }
   ],
   "pokemon": {
@@ -1124,10 +1126,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-18T03:03:15.719Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-18T03:03:15.719Z",
-      "lastPulledAt": "2026-12-18T03:03:15.719Z"
+      "lastPulledAt": "2026-12-26T00:00:04.046Z"
     },
     "187": {
       "id": 187,
