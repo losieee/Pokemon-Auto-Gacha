@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 446,
-  "updatedAt": "2026-12-26T11:29:07.932Z",
+  "totalPulls": 447,
+  "updatedAt": "2026-12-26T16:56:22.231Z",
   "lastPull": {
-    "id": 713,
-    "name": "avalugg",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
+    "id": 128,
+    "name": "tauros",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
     "types": [
-      "ice"
+      "normal"
     ],
-    "totalStats": 514,
-    "grade": "SR",
-    "pulledAt": "2026-12-26T11:29:07.932Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-26T16:56:22.231Z"
   },
   "pulls": [
+    {
+      "id": 128,
+      "name": "tauros",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-26T16:56:22.231Z"
+    },
     {
       "id": 713,
       "name": "avalugg",
@@ -114,17 +125,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-24T15:38:24.056Z"
-    },
-    {
-      "id": 201,
-      "name": "unown",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 336,
-      "grade": "N",
-      "pulledAt": "2026-12-24T08:07:04.373Z"
     }
   ],
   "pokemon": {
@@ -774,6 +774,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T19:42:08.900Z",
       "lastPulledAt": "2026-10-09T19:42:08.900Z"
+    },
+    "128": {
+      "id": 128,
+      "name": "tauros",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-26T16:56:22.231Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T16:56:22.231Z",
+      "lastPulledAt": "2026-12-26T16:56:22.231Z"
     },
     "131": {
       "id": 131,
