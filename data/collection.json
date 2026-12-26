@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 445,
-  "updatedAt": "2026-12-26T04:59:44.230Z",
+  "totalPulls": 446,
+  "updatedAt": "2026-12-26T11:29:07.932Z",
   "lastPull": {
-    "id": 677,
-    "name": "espurr",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/677.png",
+    "id": 713,
+    "name": "avalugg",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
     "types": [
-      "psychic"
+      "ice"
     ],
-    "totalStats": 355,
-    "grade": "N",
-    "pulledAt": "2026-12-26T04:59:44.230Z"
+    "totalStats": 514,
+    "grade": "SR",
+    "pulledAt": "2026-12-26T11:29:07.932Z"
   },
   "pulls": [
+    {
+      "id": 713,
+      "name": "avalugg",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 514,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T11:29:07.932Z"
+    },
     {
       "id": 677,
       "name": "espurr",
@@ -114,18 +125,6 @@
       "totalStats": 336,
       "grade": "N",
       "pulledAt": "2026-12-24T08:07:04.373Z"
-    },
-    {
-      "id": 898,
-      "name": "calyrex",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/898.png",
-      "types": [
-        "psychic",
-        "grass"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T01:56:47.618Z"
     }
   ],
   "pokemon": {
@@ -4135,6 +4134,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T22:35:47.478Z",
       "lastPulledAt": "2026-10-04T22:35:47.478Z"
+    },
+    "713": {
+      "id": 713,
+      "name": "avalugg",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 514,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T11:29:07.932Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T11:29:07.932Z",
+      "lastPulledAt": "2026-12-26T11:29:07.932Z"
     },
     "718": {
       "id": 718,
