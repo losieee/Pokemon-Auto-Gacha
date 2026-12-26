@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 447,
-  "updatedAt": "2026-12-26T16:56:22.231Z",
+  "totalPulls": 448,
+  "updatedAt": "2026-12-26T20:35:25.318Z",
   "lastPull": {
-    "id": 128,
-    "name": "tauros",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
+    "id": 673,
+    "name": "gogoat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
     "types": [
-      "normal"
+      "grass"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-26T16:56:22.231Z"
+    "totalStats": 531,
+    "grade": "SR",
+    "pulledAt": "2026-12-26T20:35:25.318Z"
   },
   "pulls": [
+    {
+      "id": 673,
+      "name": "gogoat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 531,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T20:35:25.318Z"
+    },
     {
       "id": 128,
       "name": "tauros",
@@ -113,18 +124,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-24T20:49:56.814Z"
-    },
-    {
-      "id": 787,
-      "name": "tapu-bulu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
-      "types": [
-        "grass",
-        "fairy"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T15:38:24.056Z"
     }
   ],
   "pokemon": {
@@ -3899,6 +3898,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T23:57:54.784Z",
       "lastPulledAt": "2026-10-26T13:22:15.327Z"
+    },
+    "673": {
+      "id": 673,
+      "name": "gogoat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 531,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T20:35:25.318Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T20:35:25.318Z",
+      "lastPulledAt": "2026-12-26T20:35:25.318Z"
     },
     "675": {
       "id": 675,
