@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-26T23:58:01.112Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-27T04:10:28.890Z",
   "lastPull": {
-    "id": 907,
-    "name": "floragato",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+    "id": 665,
+    "name": "spewpa",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png",
     "types": [
-      "grass"
+      "bug"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-26T23:58:01.112Z"
+    "totalStats": 213,
+    "grade": "N",
+    "pulledAt": "2026-12-27T04:10:28.890Z"
   },
   "pulls": [
+    {
+      "id": 665,
+      "name": "spewpa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 213,
+      "grade": "N",
+      "pulledAt": "2026-12-27T04:10:28.890Z"
+    },
     {
       "id": 907,
       "name": "floragato",
@@ -113,17 +124,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-25T07:11:57.138Z"
-    },
-    {
-      "id": 417,
-      "name": "pachirisu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/417.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-25T00:52:58.144Z"
     }
   ],
   "pokemon": {
@@ -3883,6 +3883,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-25T20:14:28.754Z",
       "lastPulledAt": "2026-12-25T20:14:28.754Z"
+    },
+    "665": {
+      "id": 665,
+      "name": "spewpa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 213,
+      "grade": "N",
+      "pulledAt": "2026-12-27T04:10:28.890Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T04:10:28.890Z",
+      "lastPulledAt": "2026-12-27T04:10:28.890Z"
     },
     "669": {
       "id": 669,
