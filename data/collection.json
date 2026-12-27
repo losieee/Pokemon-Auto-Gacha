@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 452,
-  "updatedAt": "2026-12-27T17:23:27.733Z",
+  "totalPulls": 453,
+  "updatedAt": "2026-12-27T21:30:11.638Z",
   "lastPull": {
-    "id": 867,
-    "name": "runerigus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
+    "id": 673,
+    "name": "gogoat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
     "types": [
-      "ground",
-      "ghost"
+      "grass"
     ],
-    "totalStats": 483,
-    "grade": "R",
-    "pulledAt": "2026-12-27T17:23:27.733Z"
+    "totalStats": 531,
+    "grade": "SR",
+    "pulledAt": "2026-12-27T21:30:11.638Z"
   },
   "pulls": [
+    {
+      "id": 673,
+      "name": "gogoat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 531,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T21:30:11.638Z"
+    },
     {
       "id": 867,
       "name": "runerigus",
@@ -116,17 +126,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-26T00:00:04.046Z"
-    },
-    {
-      "id": 664,
-      "name": "scatterbug",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 200,
-      "grade": "N",
-      "pulledAt": "2026-12-25T20:14:28.754Z"
     }
   ],
   "pokemon": {
@@ -3927,10 +3926,10 @@
       "totalStats": 531,
       "grade": "SR",
       "pulledAt": "2026-12-26T20:35:25.318Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-26T20:35:25.318Z",
-      "lastPulledAt": "2026-12-26T20:35:25.318Z"
+      "lastPulledAt": "2026-12-27T21:30:11.638Z"
     },
     "675": {
       "id": 675,
