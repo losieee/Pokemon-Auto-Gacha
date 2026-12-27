@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 451,
-  "updatedAt": "2026-12-27T11:10:41.256Z",
+  "totalPulls": 452,
+  "updatedAt": "2026-12-27T17:23:27.733Z",
   "lastPull": {
-    "id": 660,
-    "name": "diggersby",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
+    "id": 867,
+    "name": "runerigus",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
     "types": [
-      "normal",
-      "ground"
+      "ground",
+      "ghost"
     ],
-    "totalStats": 423,
+    "totalStats": 483,
     "grade": "R",
-    "pulledAt": "2026-12-27T11:10:41.256Z"
+    "pulledAt": "2026-12-27T17:23:27.733Z"
   },
   "pulls": [
+    {
+      "id": 867,
+      "name": "runerigus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
+      "types": [
+        "ground",
+        "ghost"
+      ],
+      "totalStats": 483,
+      "grade": "R",
+      "pulledAt": "2026-12-27T17:23:27.733Z"
+    },
     {
       "id": 660,
       "name": "diggersby",
@@ -115,17 +127,6 @@
       "totalStats": 200,
       "grade": "N",
       "pulledAt": "2026-12-25T20:14:28.754Z"
-    },
-    {
-      "id": 744,
-      "name": "rockruff",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 280,
-      "grade": "N",
-      "pulledAt": "2026-12-25T14:47:47.163Z"
     }
   ],
   "pokemon": {
@@ -4955,6 +4956,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T05:54:48.903Z",
       "lastPulledAt": "2026-11-14T21:07:44.429Z"
+    },
+    "867": {
+      "id": 867,
+      "name": "runerigus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
+      "types": [
+        "ground",
+        "ghost"
+      ],
+      "totalStats": 483,
+      "grade": "R",
+      "pulledAt": "2026-12-27T17:23:27.733Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T17:23:27.733Z",
+      "lastPulledAt": "2026-12-27T17:23:27.733Z"
     },
     "868": {
       "id": 868,
