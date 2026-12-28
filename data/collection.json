@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 453,
-  "updatedAt": "2026-12-27T21:30:11.638Z",
+  "totalPulls": 454,
+  "updatedAt": "2026-12-28T01:29:37.630Z",
   "lastPull": {
-    "id": 673,
-    "name": "gogoat",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
+    "id": 446,
+    "name": "munchlax",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
     "types": [
-      "grass"
+      "normal"
     ],
-    "totalStats": 531,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T21:30:11.638Z"
+    "totalStats": 390,
+    "grade": "N",
+    "pulledAt": "2026-12-28T01:29:37.630Z"
   },
   "pulls": [
+    {
+      "id": 446,
+      "name": "munchlax",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 390,
+      "grade": "N",
+      "pulledAt": "2026-12-28T01:29:37.630Z"
+    },
     {
       "id": 673,
       "name": "gogoat",
@@ -114,18 +125,6 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-12-26T04:59:44.230Z"
-    },
-    {
-      "id": 184,
-      "name": "azumarill",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-26T00:00:04.046Z"
     }
   ],
   "pokemon": {
@@ -2658,6 +2657,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T04:03:28.807Z",
       "lastPulledAt": "2026-12-19T18:45:14.768Z"
+    },
+    "446": {
+      "id": 446,
+      "name": "munchlax",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 390,
+      "grade": "N",
+      "pulledAt": "2026-12-28T01:29:37.630Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T01:29:37.630Z",
+      "lastPulledAt": "2026-12-28T01:29:37.630Z"
     },
     "462": {
       "id": 462,
