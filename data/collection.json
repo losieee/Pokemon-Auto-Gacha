@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 455,
-  "updatedAt": "2026-12-28T08:38:33.977Z",
+  "totalPulls": 456,
+  "updatedAt": "2026-12-28T19:24:35.847Z",
   "lastPull": {
-    "id": 987,
-    "name": "flutter-mane",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/987.png",
+    "id": 94,
+    "name": "gengar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
     "types": [
       "ghost",
-      "fairy"
+      "poison"
     ],
-    "totalStats": 570,
+    "totalStats": 500,
     "grade": "SR",
-    "pulledAt": "2026-12-28T08:38:33.977Z"
+    "pulledAt": "2026-12-28T19:24:35.847Z"
   },
   "pulls": [
+    {
+      "id": 94,
+      "name": "gengar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-28T19:24:35.847Z"
+    },
     {
       "id": 987,
       "name": "flutter-mane",
@@ -116,17 +128,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-26T16:56:22.231Z"
-    },
-    {
-      "id": 713,
-      "name": "avalugg",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/713.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 514,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T11:29:07.932Z"
     }
   ],
   "pokemon": {
@@ -578,6 +579,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T05:42:01.185Z",
       "lastPulledAt": "2026-09-30T05:42:01.185Z"
+    },
+    "94": {
+      "id": 94,
+      "name": "gengar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-28T19:24:35.847Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T19:24:35.847Z",
+      "lastPulledAt": "2026-12-28T19:24:35.847Z"
     },
     "98": {
       "id": 98,
