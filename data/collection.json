@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 458,
-  "updatedAt": "2026-12-29T09:57:03.715Z",
+  "totalPulls": 459,
+  "updatedAt": "2026-12-29T17:39:14.492Z",
   "lastPull": {
-    "id": 593,
-    "name": "jellicent-male",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
+    "id": 209,
+    "name": "snubbull",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
     "types": [
-      "water",
-      "ghost"
+      "fairy"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-29T09:57:03.715Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-29T17:39:14.492Z"
   },
   "pulls": [
+    {
+      "id": 209,
+      "name": "snubbull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-29T17:39:14.492Z"
+    },
     {
       "id": 593,
       "name": "jellicent-male",
@@ -119,17 +129,6 @@
       "totalStats": 213,
       "grade": "N",
       "pulledAt": "2026-12-27T04:10:28.890Z"
-    },
-    {
-      "id": 907,
-      "name": "floragato",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-26T23:58:01.112Z"
     }
   ],
   "pokemon": {
@@ -1374,10 +1373,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-10-17T09:42:21.491Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T09:42:21.491Z",
-      "lastPulledAt": "2026-10-17T09:42:21.491Z"
+      "lastPulledAt": "2026-12-29T17:39:14.492Z"
     },
     "217": {
       "id": 217,
