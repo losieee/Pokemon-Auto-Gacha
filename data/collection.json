@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 457,
-  "updatedAt": "2026-12-29T02:32:12.904Z",
+  "totalPulls": 458,
+  "updatedAt": "2026-12-29T09:57:03.715Z",
   "lastPull": {
-    "id": 717,
-    "name": "yveltal",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/717.png",
+    "id": 593,
+    "name": "jellicent-male",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
     "types": [
-      "dark",
-      "flying"
+      "water",
+      "ghost"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-29T02:32:12.904Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-29T09:57:03.715Z"
   },
   "pulls": [
+    {
+      "id": 593,
+      "name": "jellicent-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-29T09:57:03.715Z"
+    },
     {
       "id": 717,
       "name": "yveltal",
@@ -118,17 +130,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-26T23:58:01.112Z"
-    },
-    {
-      "id": 673,
-      "name": "gogoat",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 531,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T20:35:25.318Z"
     }
   ],
   "pokemon": {
@@ -3497,6 +3498,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T00:25:17.219Z",
       "lastPulledAt": "2026-10-23T10:27:35.626Z"
+    },
+    "593": {
+      "id": 593,
+      "name": "jellicent-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/593.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-29T09:57:03.715Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T09:57:03.715Z",
+      "lastPulledAt": "2026-12-29T09:57:03.715Z"
     },
     "594": {
       "id": 594,
