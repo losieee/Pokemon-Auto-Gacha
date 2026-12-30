@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-29T22:50:01.987Z",
+  "totalPulls": 461,
+  "updatedAt": "2026-12-30T03:03:30.274Z",
   "lastPull": {
-    "id": 893,
-    "name": "zarude",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/893.png",
+    "id": 372,
+    "name": "shelgon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
     "types": [
-      "dark",
-      "grass"
+      "dragon"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-29T22:50:01.987Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-30T03:03:30.274Z"
   },
   "pulls": [
+    {
+      "id": 372,
+      "name": "shelgon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-30T03:03:30.274Z"
+    },
     {
       "id": 893,
       "name": "zarude",
@@ -119,18 +129,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-12-27T17:23:27.733Z"
-    },
-    {
-      "id": 660,
-      "name": "diggersby",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/660.png",
-      "types": [
-        "normal",
-        "ground"
-      ],
-      "totalStats": 423,
-      "grade": "R",
-      "pulledAt": "2026-12-27T11:10:41.256Z"
     }
   ],
   "pokemon": {
@@ -2199,6 +2197,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-12T17:46:08.716Z",
       "lastPulledAt": "2026-10-12T17:46:08.716Z"
+    },
+    "372": {
+      "id": 372,
+      "name": "shelgon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-30T03:03:30.274Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T03:03:30.274Z",
+      "lastPulledAt": "2026-12-30T03:03:30.274Z"
     },
     "374": {
       "id": 374,
