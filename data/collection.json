@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 463,
-  "updatedAt": "2026-12-30T17:56:48.840Z",
+  "totalPulls": 464,
+  "updatedAt": "2026-12-30T23:10:17.106Z",
   "lastPull": {
-    "id": 882,
-    "name": "dracovish",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png",
+    "id": 192,
+    "name": "sunflora",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png",
     "types": [
-      "water",
-      "dragon"
+      "grass"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-30T17:56:48.840Z"
+    "totalStats": 425,
+    "grade": "R",
+    "pulledAt": "2026-12-30T23:10:17.106Z"
   },
   "pulls": [
+    {
+      "id": 192,
+      "name": "sunflora",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 425,
+      "grade": "R",
+      "pulledAt": "2026-12-30T23:10:17.106Z"
+    },
     {
       "id": 882,
       "name": "dracovish",
@@ -120,17 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-28T08:38:33.977Z"
-    },
-    {
-      "id": 446,
-      "name": "munchlax",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 390,
-      "grade": "N",
-      "pulledAt": "2026-12-28T01:29:37.630Z"
     }
   ],
   "pokemon": {
@@ -1210,6 +1209,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-12T02:28:23.926Z",
       "lastPulledAt": "2026-11-12T02:28:23.926Z"
+    },
+    "192": {
+      "id": 192,
+      "name": "sunflora",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 425,
+      "grade": "R",
+      "pulledAt": "2026-12-30T23:10:17.106Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T23:10:17.106Z",
+      "lastPulledAt": "2026-12-30T23:10:17.106Z"
     },
     "194": {
       "id": 194,
