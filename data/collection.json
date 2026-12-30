@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 461,
-  "updatedAt": "2026-12-30T03:03:30.274Z",
+  "totalPulls": 462,
+  "updatedAt": "2026-12-30T10:33:09.029Z",
   "lastPull": {
-    "id": 372,
-    "name": "shelgon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+    "id": 249,
+    "name": "lugia",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
     "types": [
-      "dragon"
+      "psychic",
+      "flying"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-30T03:03:30.274Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-30T10:33:09.029Z"
   },
   "pulls": [
+    {
+      "id": 249,
+      "name": "lugia",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-30T10:33:09.029Z"
+    },
     {
       "id": 372,
       "name": "shelgon",
@@ -117,18 +130,6 @@
       "totalStats": 531,
       "grade": "SR",
       "pulledAt": "2026-12-27T21:30:11.638Z"
-    },
-    {
-      "id": 867,
-      "name": "runerigus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
-      "types": [
-        "ground",
-        "ghost"
-      ],
-      "totalStats": 483,
-      "grade": "R",
-      "pulledAt": "2026-12-27T17:23:27.733Z"
     }
   ],
   "pokemon": {
@@ -1560,10 +1561,10 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-09-16T06:14:48.892Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T06:14:48.892Z",
-      "lastPulledAt": "2026-09-16T06:14:48.892Z"
+      "lastPulledAt": "2026-12-30T10:33:09.029Z"
     },
     "251": {
       "id": 251,
