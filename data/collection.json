@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 462,
-  "updatedAt": "2026-12-30T10:33:09.029Z",
+  "totalPulls": 463,
+  "updatedAt": "2026-12-30T17:56:48.840Z",
   "lastPull": {
-    "id": 249,
-    "name": "lugia",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
+    "id": 882,
+    "name": "dracovish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png",
     "types": [
-      "psychic",
-      "flying"
+      "water",
+      "dragon"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-30T10:33:09.029Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-30T17:56:48.840Z"
   },
   "pulls": [
+    {
+      "id": 882,
+      "name": "dracovish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/882.png",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T17:56:48.840Z"
+    },
     {
       "id": 249,
       "name": "lugia",
@@ -119,17 +131,6 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-12-28T01:29:37.630Z"
-    },
-    {
-      "id": 673,
-      "name": "gogoat",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/673.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 531,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T21:30:11.638Z"
     }
   ],
   "pokemon": {
@@ -5141,10 +5142,10 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-10-13T11:15:28.927Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-13T11:15:28.927Z",
-      "lastPulledAt": "2026-10-13T11:15:28.927Z"
+      "lastPulledAt": "2026-12-30T17:56:48.840Z"
     },
     "884": {
       "id": 884,
