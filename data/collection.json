@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 464,
-  "updatedAt": "2026-12-30T23:10:17.106Z",
+  "totalPulls": 465,
+  "updatedAt": "2026-12-31T03:42:32.496Z",
   "lastPull": {
-    "id": 192,
-    "name": "sunflora",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/192.png",
+    "id": 714,
+    "name": "noibat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png",
     "types": [
-      "grass"
+      "flying",
+      "dragon"
     ],
-    "totalStats": 425,
-    "grade": "R",
-    "pulledAt": "2026-12-30T23:10:17.106Z"
+    "totalStats": 245,
+    "grade": "N",
+    "pulledAt": "2026-12-31T03:42:32.496Z"
   },
   "pulls": [
+    {
+      "id": 714,
+      "name": "noibat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png",
+      "types": [
+        "flying",
+        "dragon"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-31T03:42:32.496Z"
+    },
     {
       "id": 192,
       "name": "sunflora",
@@ -118,18 +131,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-28T19:24:35.847Z"
-    },
-    {
-      "id": 987,
-      "name": "flutter-mane",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/987.png",
-      "types": [
-        "ghost",
-        "fairy"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-28T08:38:33.977Z"
     }
   ],
   "pokemon": {
@@ -4276,6 +4277,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-26T11:29:07.932Z",
       "lastPulledAt": "2026-12-26T11:29:07.932Z"
+    },
+    "714": {
+      "id": 714,
+      "name": "noibat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png",
+      "types": [
+        "flying",
+        "dragon"
+      ],
+      "totalStats": 245,
+      "grade": "N",
+      "pulledAt": "2026-12-31T03:42:32.496Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T03:42:32.496Z",
+      "lastPulledAt": "2026-12-31T03:42:32.496Z"
     },
     "717": {
       "id": 717,
