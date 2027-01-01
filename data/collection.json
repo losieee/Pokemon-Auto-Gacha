@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 468,
-  "updatedAt": "2026-12-31T23:59:05.562Z",
+  "totalPulls": 469,
+  "updatedAt": "2027-01-01T05:36:36.576Z",
   "lastPull": {
-    "id": 284,
-    "name": "masquerain",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png",
+    "id": 749,
+    "name": "mudbray",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
     "types": [
-      "bug",
-      "flying"
+      "ground"
     ],
-    "totalStats": 454,
-    "grade": "R",
-    "pulledAt": "2026-12-31T23:59:05.562Z"
+    "totalStats": 385,
+    "grade": "N",
+    "pulledAt": "2027-01-01T05:36:36.576Z"
   },
   "pulls": [
+    {
+      "id": 749,
+      "name": "mudbray",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2027-01-01T05:36:36.576Z"
+    },
     {
       "id": 284,
       "name": "masquerain",
@@ -118,17 +128,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-29T22:50:01.987Z"
-    },
-    {
-      "id": 209,
-      "name": "snubbull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-29T17:39:14.492Z"
     }
   ],
   "pokemon": {
@@ -4478,6 +4477,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T22:12:56.207Z",
       "lastPulledAt": "2026-10-30T12:14:38.809Z"
+    },
+    "749": {
+      "id": 749,
+      "name": "mudbray",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2027-01-01T05:36:36.576Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T05:36:36.576Z",
+      "lastPulledAt": "2027-01-01T05:36:36.576Z"
     },
     "750": {
       "id": 750,
