@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 470,
-  "updatedAt": "2027-01-01T13:55:03.336Z",
+  "totalPulls": 471,
+  "updatedAt": "2027-01-01T21:04:09.885Z",
   "lastPull": {
-    "id": 994,
-    "name": "iron-moth",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/994.png",
+    "id": 868,
+    "name": "milcery",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
     "types": [
-      "fire",
-      "poison"
+      "fairy"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2027-01-01T13:55:03.336Z"
+    "totalStats": 270,
+    "grade": "N",
+    "pulledAt": "2027-01-01T21:04:09.885Z"
   },
   "pulls": [
+    {
+      "id": 868,
+      "name": "milcery",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2027-01-01T21:04:09.885Z"
+    },
     {
       "id": 994,
       "name": "iron-moth",
@@ -118,17 +128,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-30T10:33:09.029Z"
-    },
-    {
-      "id": 372,
-      "name": "shelgon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-30T03:03:30.274Z"
     }
   ],
   "pokemon": {
@@ -5140,10 +5139,10 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-10-21T22:40:47.845Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T22:40:47.845Z",
-      "lastPulledAt": "2026-10-21T22:40:47.845Z"
+      "lastPulledAt": "2027-01-01T21:04:09.885Z"
     },
     "869": {
       "id": 869,
