@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 469,
-  "updatedAt": "2027-01-01T05:36:36.576Z",
+  "totalPulls": 470,
+  "updatedAt": "2027-01-01T13:55:03.336Z",
   "lastPull": {
-    "id": 749,
-    "name": "mudbray",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
+    "id": 994,
+    "name": "iron-moth",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/994.png",
     "types": [
-      "ground"
+      "fire",
+      "poison"
     ],
-    "totalStats": 385,
-    "grade": "N",
-    "pulledAt": "2027-01-01T05:36:36.576Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2027-01-01T13:55:03.336Z"
   },
   "pulls": [
+    {
+      "id": 994,
+      "name": "iron-moth",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/994.png",
+      "types": [
+        "fire",
+        "poison"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T13:55:03.336Z"
+    },
     {
       "id": 749,
       "name": "mudbray",
@@ -116,18 +129,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-30T03:03:30.274Z"
-    },
-    {
-      "id": 893,
-      "name": "zarude",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/893.png",
-      "types": [
-        "dark",
-        "grass"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-29T22:50:01.987Z"
     }
   ],
   "pokemon": {
@@ -5806,10 +5807,10 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-09-16T22:04:07.533Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T22:04:07.533Z",
-      "lastPulledAt": "2026-09-16T22:04:07.533Z"
+      "lastPulledAt": "2027-01-01T13:55:03.336Z"
     },
     "995": {
       "id": 995,
