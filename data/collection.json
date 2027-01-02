@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 471,
-  "updatedAt": "2027-01-01T21:04:09.885Z",
+  "totalPulls": 472,
+  "updatedAt": "2027-01-02T01:55:41.519Z",
   "lastPull": {
-    "id": 868,
-    "name": "milcery",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+    "id": 655,
+    "name": "delphox",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/655.png",
     "types": [
-      "fairy"
+      "fire",
+      "psychic"
     ],
-    "totalStats": 270,
-    "grade": "N",
-    "pulledAt": "2027-01-01T21:04:09.885Z"
+    "totalStats": 534,
+    "grade": "SR",
+    "pulledAt": "2027-01-02T01:55:41.519Z"
   },
   "pulls": [
+    {
+      "id": 655,
+      "name": "delphox",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/655.png",
+      "types": [
+        "fire",
+        "psychic"
+      ],
+      "totalStats": 534,
+      "grade": "SR",
+      "pulledAt": "2027-01-02T01:55:41.519Z"
+    },
     {
       "id": 868,
       "name": "milcery",
@@ -116,18 +129,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-30T17:56:48.840Z"
-    },
-    {
-      "id": 249,
-      "name": "lugia",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/249.png",
-      "types": [
-        "psychic",
-        "flying"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-30T10:33:09.029Z"
     }
   ],
   "pokemon": {
@@ -3917,6 +3918,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T05:50:45.233Z",
       "lastPulledAt": "2026-12-21T23:35:42.596Z"
+    },
+    "655": {
+      "id": 655,
+      "name": "delphox",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/655.png",
+      "types": [
+        "fire",
+        "psychic"
+      ],
+      "totalStats": 534,
+      "grade": "SR",
+      "pulledAt": "2027-01-02T01:55:41.519Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T01:55:41.519Z",
+      "lastPulledAt": "2027-01-02T01:55:41.519Z"
     },
     "656": {
       "id": 656,
